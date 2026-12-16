@@ -1,4 +1,9 @@
-<!DOCTYPE html>
+
+            
+         
+             
+            
+                <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -250,12 +255,13 @@
                 - Project Lead & Hardware</p><br>
                 <p><strong>2. <abbr title="VU2F2627071">Parth Ade</abbr></strong> <br> 
                 - Software & Coding</p></br>
-                <p><strong>3. <abbr title="VU2F2627074">Sahil</abbr></strong> <br>
+                <p><strong>3. <abbr title="VU2F2627074">Sahil Ghodke</abbr></strong> <br>
                 - Circuit Design & Testing</p><br>
-                <p><strong>4. <abbr title="VU2F26270">member 4</abbr></strong> <br> 
-                - Documentation</p><br>
-                <p><strong>5. <abbr title="VU2F26270">member 5</abbr></strong> </p><br>
-                <p><strong>6. <abbr title="">Member Name 4</abbr></strong> </p>
+                <p><strong>4. <abbr title="VU2F2627072">Shreya Jadhav </abbr></strong> <br> 
+                - Presentation</p><br>
+                <p><strong>5. <abbr title="VU2F2627075">Devanshi Singh</abbr></strong><br> 
+                - Presentation</p><br>
+                <p><strong>6. <abbr title="VU2F2627094">Alfiya Shaikh</abbr></strong><br> - Documentation</p>
             </div>
         </div>
 
@@ -282,14 +288,14 @@
                 <h1>Live Solar Tracker</h1>
             </div>
             <div class="info-box tracker-display">
-                <p> Solar Panel Angle:</p>
-                <div class="sun-angle" id="angle-value">90°</div>
-                <p id="status-text">Status: Optimal Sunlight (Afternoon Time)</p>
-                
-                <label for="sun-slider" style="display:block; margin-top:20px; font-size:14px; color:#64748b;">
-                    Simulate Sun Position :
-                </label>
-                <input type="range" id="sun-slider" min="0" max="180" value="90" oninput="updateTracker(this.value)">
+                <p>Dual-Axis Solar Panel Position:</p>
+                <p style="margin-top:12px;">Horizontal (East ↔ West): <strong id="azimuth-value">90°</strong></p>
+                <label for="azimuth-slider" style="display:block; margin-top:12px; font-size:14px; color:#64748b;">Simulate horizontal sun position:</label>
+                <input type="range" id="azimuth-slider" min="0" max="180" value="90" oninput="updateTracker()">
+                <p style="margin-top:16px;">Vertical (Elevation): <strong id="elevation-value">45°</strong></p>
+                <label for="elevation-slider" style="display:block; margin-top:12px; font-size:14px; color:#64748b;">Simulate vertical sun position:</label>
+                <input type="range" id="elevation-slider" min="0" max="90" value="45" oninput="updateTracker()">
+                <p id="status-text" style="margin-top:14px;">Status: Centered — both axes aligned</p>
             </div>
         </div>
     </div>
@@ -315,18 +321,16 @@
             document.getElementById(sectionId).classList.add('active');
         }
 
-        // सोलर ट्रॅकिंग डेमो अपडेट करण्यासाठी फंक्शन
-        function updateTracker(angle) {
-            document.getElementById('angle-value').innerText = angle + "°";
-            const status = document.getElementById('status-text');
-            
-            if (angle < 60) {
-                status.innerText = "Status: East Facing (Morning Time)";
-            } else if (angle <= 120) {
-                status.innerText = "Status: Optimal Sunlight (Afternoon Time)";
-            } else {
-                status.innerText = "Status: West Facing (Evening Time)";
-            }
+        // Update the horizontal (azimuth) and vertical (elevation) demo axes.
+        function updateTracker() {
+            const azimuth = Number(document.getElementById('azimuth-slider').value);
+            const elevation = Number(document.getElementById('elevation-slider').value);
+            document.getElementById('azimuth-value').innerText = azimuth + "°";
+            document.getElementById('elevation-value').innerText = elevation + "°";
+
+            const direction = azimuth < 60 ? 'East' : azimuth > 120 ? 'West' : 'Center';
+            const height = elevation < 30 ? 'Low' : elevation > 60 ? 'High' : 'Mid';
+            document.getElementById('status-text').innerText = `Status: ${direction} / ${height} — dual-axis position`;
         }
 
         // Keep the project home accessible after login when returning from another page.
@@ -336,5 +340,6 @@
     </script>
 
 </body>
-  </html>
+</html>
+
   
