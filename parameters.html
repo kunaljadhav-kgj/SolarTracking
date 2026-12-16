@@ -227,6 +227,7 @@
                 <div class="bg-slate-900 p-1 rounded-xl border border-slate-700 flex items-center">
                     <button id="btn-en" onclick="setLanguage('en')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition bg-amber-500 text-slate-950">EN</button>
                     <button id="btn-mr" onclick="setLanguage('mr')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition text-slate-400 hover:text-white">मराठी</button>
+                    <button id="btn-hi" onclick="setLanguage('hi')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold transition text-slate-400 hover:text-white">हिन्दी</button>
                 </div>
             </div>
         </div>
@@ -247,7 +248,7 @@
                 </span>
                 <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-4 leading-tight" data-en="Automatic Solar Tracking System" data-mr="स्वयंचलित सोलर ट्रॅकिंग सिस्टीम">
                     Automatic Solar Tracking System
-                </h2>
+                    </h2>
                 <p class="text-slate-400 text-sm sm:text-lg leading-relaxed" data-en="Explore the 4 engineering fundamentals below or launch 'Our Parameters' to configure Fixed Parameters, inspect step-by-step calculations, and analyze live performance graphs." data-mr="खालील ४ तांत्रिक विभाग पहा किंवा 'Our Parameters' वर क्लिक करून Fixed Parameters सेट करा, स्टेप-बाय-स्टेप कॅल्क्युलेशन आणि ग्राफ तपासा.">
                     Explore the 4 engineering fundamentals below or launch 'Our Parameters' to configure Fixed Parameters, inspect step-by-step calculations, and analyze live performance graphs.
                 </p>
@@ -297,8 +298,8 @@
                         <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition" data-en="1. Introduction to Solar Tracking" data-mr="१. सोलर ट्रॅकिंगची ओळख (Introduction)">
                             1. Introduction to Solar Tracking
                         </h3>
-                        <p class="text-slate-400 text-sm leading-relaxed" data-en="Understand what solar tracking is, why fixed panels lose energy, and compare Single-Axis vs. Dual-Axis trackers." data-mr="सोलर ट्रॅकिंग म्हणजे काय, स्थिर पॅनेलमध्ये ऊर्जा का वाया जाते आणि सिंगल-ॲक्सिस व ड्युअल-ॲक्सिस ट्रॅकरमधील फरक जाणून घ्या.">
-                            Understand what solar tracking is, why fixed panels lose energy, and compare Single-Axis vs. Dual-Axis trackers.
+                        <p class="text-slate-400 text-sm leading-relaxed" data-en="Learn how this dual-axis tracker uses four LDR sensors and two servo motors to follow sunlight horizontally and vertically." data-mr="चार LDR सेन्सर आणि दोन servo motors वापरून हा dual-axis tracker सूर्याचा आडवा व उभा मागोवा कसा घेतो ते जाणून घ्या.">
+                            Learn how this dual-axis tracker uses four LDR sensors and two servo motors to follow sunlight horizontally and vertically.
                         </p>
                     </div>
                     <div class="mt-5 pt-3.5 border-t border-slate-800/80 flex items-center gap-2 text-xs font-semibold text-amber-400">
@@ -416,6 +417,7 @@
                     <button onclick="openParametersSub('fixed')" id="mpill-fixed" class="mpill px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-slate-800 text-slate-300 hover:bg-slate-700">Fixed Parameters</button>
                     <button onclick="openParametersSub('basic')" id="mpill-basic" class="mpill px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-slate-800 text-slate-300 hover:bg-slate-700">Basic Parameters</button>
                     <button onclick="openParametersSub('energy')" id="mpill-energy" class="mpill px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-slate-800 text-slate-300 hover:bg-slate-700">Energy Parameters</button>
+                    <button onclick="openParametersSub('output')" id="mpill-output" class="mpill px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-slate-800 text-slate-300 hover:bg-slate-700">Solar Output Diagram</button>
                     <button onclick="openParametersSub('graph')" id="mpill-graph" class="mpill px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-slate-800 text-slate-300 hover:bg-slate-700">Graphical Analysis</button>
                     <button onclick="openParametersSub('dist')" id="mpill-dist" class="mpill px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-slate-800 text-slate-300 hover:bg-slate-700">Energy Distribution</button>
                 </div>
@@ -458,7 +460,7 @@
                                 <div>
                                     <div class="text-lg sm:text-xl font-bold text-white group-hover:text-emerald-400 transition">Basic Parameters</div>
                                     <div class="text-xs text-slate-400" data-en="Angle of Tracking, Angular Speed, Linear Speed & Tracking Time (with calculation dots)" data-mr="कोन, कोनीय वेग, रेषीय वेग आणि ट्रॅकिंग वेळ (कॅल्क्युलेशन डॉटसह)">Angle of Tracking, Angular Speed, Linear Speed & Tracking Time (with calculation dots)</div>
-                                </div>
+                                    </div>
                             </div>
                             <span class="w-10 h-10 rounded-xl bg-slate-800 group-hover:bg-emerald-500 group-hover:text-slate-950 text-slate-300 flex items-center justify-center transition">
                                 <i class="fa-solid fa-compass-drafting"></i>
@@ -476,6 +478,20 @@
                             </div>
                             <span class="w-10 h-10 rounded-xl bg-slate-800 group-hover:bg-sky-500 group-hover:text-slate-950 text-slate-300 flex items-center justify-center transition">
                                 <i class="fa-solid fa-bolt"></i>
+                            </span>
+                        </button>
+
+                        <!-- Solar Output Diagram -->
+                        <button onclick="openParametersSub('output')" class="w-full glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between text-left group">
+                            <div class="flex items-center gap-4">
+                                <span class="w-3 h-3 rounded-full bg-cyan-400 shadow-[0_0_10px_#22d3ee]"></span>
+                                <div>
+                                    <div class="text-lg sm:text-xl font-bold text-white group-hover:text-cyan-400 transition" data-en="Solar Output Diagram" data-mr="सोलर आउटपुट आकृती">Solar Output Diagram</div>
+                                    <div class="text-xs text-slate-400" data-en="Visualize panel output flowing to the battery and load" data-mr="पॅनेलचा आउटपुट बॅटरी आणि लोडपर्यंत कसा जातो ते पाहा">Visualize panel output flowing to the battery and load</div>
+                                </div>
+                            </div>
+                            <span class="w-10 h-10 rounded-xl bg-slate-800 group-hover:bg-cyan-500 group-hover:text-slate-950 text-slate-300 flex items-center justify-center transition">
+                                <i class="fa-solid fa-diagram-project"></i>
                             </span>
                         </button>
 
@@ -731,7 +747,6 @@
                             Dynamically calculated from your Fixed Parameters. Click the glowing dot (<span class="text-amber-400 font-bold">•</span>) on the right side of any Value box to see the exact calculation!
                         </p>
                     </div>
-
                     <div id="basic-params-list" class="space-y-6">
                         <!-- Dynamically rendered by JS with clickable right-side dot -->
                     </div>
@@ -753,6 +768,207 @@
                     <div id="energy-params-list" class="space-y-5">
                         <!-- Dynamically rendered by JS with clickable right-side dot -->
                     </div>
+
+                    <div class="mt-8 bg-slate-950/90 border border-sky-500/30 rounded-2xl p-4 sm:p-6">
+                        <div class="text-center mb-5">
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-sky-300" data-en="Solar Tracking System Diagram" data-mr="सोलर ट्रॅकिंग सिस्टम आकृती">Solar Tracking System Diagram</h3>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1" data-en="System flow and live values from the calculated output" data-mr="सिस्टमचा कार्यप्रवाह आणि मोजलेल्या आउटपुटची मूल्ये">System flow and live values from the calculated output</p>
+                        </div>
+                        <div class="w-full overflow-x-auto rounded-xl border border-slate-800 bg-slate-950">
+                            <svg viewBox="0 0 760 300" class="w-full min-w-[600px] h-auto" role="img" aria-labelledby="tracking-diagram-title tracking-diagram-desc">
+                                <title id="tracking-diagram-title">Solar tracking system diagram</title>
+                                <desc id="tracking-diagram-desc">LDR sensors send sunlight readings to a controller, which drives servo motors to position the solar panel.</desc>
+                                <defs>
+                                    <marker id="system-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                        <path d="M0,0 L8,4 L0,8 Z" fill="#38bdf8"/>
+                                    </marker>
+                                    <linearGradient id="diagram-panel-fill" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#0ea5e9"/>
+                                        <stop offset="1" stop-color="#1e3a8a"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="1" y="1" width="758" height="298" rx="16" fill="#020617" stroke="#1e293b"/>
+                                <circle cx="84" cy="78" r="28" fill="#f59e0b"/>
+                                <g stroke="#fbbf24" stroke-width="3">
+                                    <line x1="84" y1="34" x2="84" y2="20"/><line x1="84" y1="122" x2="84" y2="136"/>
+                                    <line x1="40" y1="78" x2="26" y2="78"/><line x1="128" y1="78" x2="142" y2="78"/>
+                                    <line x1="53" y1="47" x2="43" y2="37"/><line x1="115" y1="109" x2="125" y2="119"/>
+                                </g>
+                                <text x="84" y="166" fill="#fbbf24" font-size="14" font-weight="700" text-anchor="middle">SUNLIGHT</text>
+                                <rect x="174" y="55" width="130" height="105" rx="14" fill="#172554" stroke="#fbbf24" stroke-width="2"/>
+                                <text x="239" y="96" fill="#fbbf24" font-size="17" font-weight="700" text-anchor="middle">LDR SENSORS</text>
+                                <text x="239" y="122" fill="#cbd5e1" font-size="13" text-anchor="middle">Detect light</text>
+                                <line x1="304" y1="108" x2="356" y2="108" stroke="#38bdf8" stroke-width="3" marker-end="url(#system-arrow)"/>
+                                <rect x="366" y="55" width="140" height="105" rx="14" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2"/>
+                                <text x="436" y="96" fill="#7dd3fc" font-size="17" font-weight="700" text-anchor="middle">CONTROLLER</text>
+                                <text x="436" y="122" fill="#cbd5e1" font-size="13" text-anchor="middle">Process sensor data</text>
+                                <line x1="506" y1="108" x2="558" y2="108" stroke="#38bdf8" stroke-width="3" marker-end="url(#system-arrow)"/>
+                                <rect x="568" y="55" width="145" height="105" rx="14" fill="#052e2b" stroke="#34d399" stroke-width="2"/>
+                                <text x="640" y="96" fill="#6ee7b7" font-size="16" font-weight="700" text-anchor="middle">DUAL SERVOS</text>
+                                <text x="640" y="122" fill="#cbd5e1" font-size="13" text-anchor="middle">Move both axes</text>
+                                <path d="M640 160 V204 H448" fill="none" stroke="#34d399" stroke-width="2.5" marker-end="url(#system-arrow)"/>
+                                <g transform="translate(280 205)">
+                                    <polygon points="0,38 102,0 190,32 88,70" fill="url(#diagram-panel-fill)" stroke="#7dd3fc" stroke-width="3"/>
+                                    <line x1="48" y1="20" x2="137" y2="51" stroke="#7dd3fc" stroke-width="1.5"/>
+                                    <line x1="75" y1="10" x2="163" y2="41" stroke="#7dd3fc" stroke-width="1.5"/>
+                                    <line x1="32" y1="50" x2="57" y2="107" stroke="#94a3b8" stroke-width="4"/>
+                                    <line x1="135" y1="54" x2="116" y2="107" stroke="#94a3b8" stroke-width="4"/>
+                                    <line x1="28" y1="107" x2="145" y2="107" stroke="#64748b" stroke-width="5"/>
+                                </g>
+                                <text x="379" y="295" fill="#7dd3fc" font-size="14" font-weight="700" text-anchor="middle">DUAL-AXIS SOLAR PANEL</text>
+                            </svg>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4 text-center">
+                            <div class="rounded-xl bg-slate-900 border border-slate-800 p-3">
+                                <div class="text-xs text-slate-400" data-en="Tracking Sweep" data-mr="ट्रॅकिंग कोन">Tracking Sweep</div>
+                                <strong id="diagram-angle-output" class="text-amber-300 font-mono">—</strong>
+                            </div>
+                            <div class="rounded-xl bg-slate-900 border border-slate-800 p-3">
+                                <div class="text-xs text-slate-400" data-en="Calculated Power" data-mr="मोजलेली पॉवर">Calculated Power</div>
+                                <strong id="diagram-power-output" class="text-emerald-300 font-mono">—</strong>
+                            </div>
+                            <div class="rounded-xl bg-slate-900 border border-slate-800 p-3">
+                                <div class="text-xs text-slate-400" data-en="Daily Energy Output" data-mr="दैनिक ऊर्जा आउटपुट">Daily Energy Output</div>
+                                <strong id="diagram-energy-output" class="text-sky-300 font-mono">—</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solar panel electrical output flow diagram -->
+            <div id="msub-output" class="hidden max-w-4xl mx-auto">
+                <div class="bg-slate-900/95 border-2 border-cyan-500/30 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                    <div class="text-center pb-5 mb-6 border-b border-slate-800">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white" data-en="- Solar Output Diagram -" data-mr="- सोलर आउटपुट आकृती -">- Solar Output Diagram -</h2>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1" data-en="Dual-axis panel direction and electrical output update from the selected fixed parameters." data-mr="निवडलेल्या Fixed Parameters नुसार dual-axis पॅनेलची दिशा आणि आउटपुट बदलते.">Dual-axis panel direction and electrical output update from the selected fixed parameters.</p>
+                    </div>
+
+                    <div class="w-full overflow-x-auto rounded-2xl border border-slate-800 bg-slate-950">
+                        <svg viewBox="0 0 900 430" class="w-full min-w-[700px] h-auto" role="img" aria-labelledby="output-diagram-title output-diagram-desc">
+                            <title id="output-diagram-title">Realistic 3D solar tracking system and electrical output</title>
+                                                         <desc id="output-diagram-desc">A dual-axis solar panel changes its tilt and azimuth from calculated fixed parameters and sends electrical output to a charge controller, battery, and lamp load.</desc>
+                            <defs>
+                                <linearGradient id="scene-sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#102a43"/><stop offset=".62" stop-color="#25617a"/><stop offset="1" stop-color="#b7d7d5"/></linearGradient>
+                                <linearGradient id="scene-ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#617c62"/><stop offset="1" stop-color="#263d35"/></linearGradient>
+                                <linearGradient id="solar-glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#40b7db"/><stop offset=".45" stop-color="#12528b"/><stop offset="1" stop-color="#071d45"/></linearGradient>
+                                <linearGradient id="metal-shade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#475569"/><stop offset=".45" stop-color="#e2e8f0"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+                                <linearGradient id="controller-face" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#111827"/></linearGradient>
+                                <linearGradient id="battery-face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#166534"/><stop offset="1" stop-color="#052e16"/></linearGradient>
+                                <pattern id="panel-cells" width="28" height="30" patternUnits="userSpaceOnUse"><rect width="26" height="28" rx="2" fill="url(#solar-glass)" stroke="#8bdaf5" stroke-width="1"/><path d="M3 3h18" stroke="#d7f5ff" stroke-width="1" opacity=".38"/></pattern>
+                                <filter id="scene-shadow" x="-40%" y="-40%" width="180%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+                                <filter id="scene-light" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                                <marker id="output-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5 0 9Z" fill="#22d3ee"/></marker>
+                            </defs>
+                            <rect x="1" y="1" width="898" height="428" rx="20" fill="url(#scene-sky)" stroke="#1e293b"/>
+                            <circle cx="111" cy="74" r="33" fill="#ffd166" opacity=".94" filter="url(#scene-light)"/>
+                            <g stroke="#ffe29a" stroke-width="3" opacity=".62"><path d="M111 26V13M111 135v-13M63 74H48M174 74h-15M77 40l-10-10M155 118l-10-10M145 40l10-10M67 118l10-10"/></g>
+                            <path d="M0 298 Q170 273 330 297T630 291T900 296V430H0Z" fill="url(#scene-ground)"/>
+                            <path d="M0 298 Q170 273 330 297T630 291T900 296" fill="none" stroke="#a3b18a" stroke-width="3" opacity=".75"/>
+                            <ellipse cx="171" cy="336" rx="112" ry="19" fill="#08131b" opacity=".48" filter="url(#scene-shadow)"/>
+                            <ellipse cx="545" cy="350" rx="265" ry="18" fill="#08131b" opacity=".35" filter="url(#scene-shadow)"/>
+
+                            <!-- PV module size scales with the selected panel area. -->
+                            <g id="output-panel-module" transform="translate(159 160) scale(1) translate(-159 -160)">
+                                <path d="M77 106L206 68L249 208L119 248Z" fill="#334155" stroke="#dbeafe" stroke-width="6" stroke-linejoin="round"/>
+                                <path d="M84 111L202 76L240 202L123 238Z" fill="url(#panel-cells)" stroke="#7dd3fc" stroke-width="2"/>
+                                <path d="M77 106L119 248L111 255L69 113Z" fill="#475569" stroke="#cbd5e1" stroke-width="2"/>
+                                <path d="M206 68L249 208L240 202L202 76Z" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+                                <path d="M112 143L225 109M121 172L234 138M130 202L243 167" fill="none" stroke="#bae6fd" stroke-width="2" opacity=".75"/>
+                                <path d="M123 238L240 202" stroke="#e0f2fe" stroke-width="3"/>
+                            </g>
+                            <!-- Visible elevation hinge, gimbal yoke, and motorized azimuth turntable -->
+                            <g id="output-elevation-yoke">
+                                <path d="M127 236L142 274L198 291L221 218" fill="none" stroke="url(#metal-shade)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M142 274L198 291" stroke="#334155" stroke-width="12" stroke-linecap="round"/>
+                                <path d="M145 271L198 287" stroke="url(#metal-shade)" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M133 246L185 261" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+                                <circle cx="135" cy="244" r="8" fill="#64748b" stroke="#e2e8f0" stroke-width="2.5"/>
+                                <circle cx="135" cy="244" r="3" fill="#0f172a"/>
+                                <circle cx="224" cy="217" r="8" fill="#64748b" stroke="#e2e8f0" stroke-width="2.5"/>
+                                <circle cx="224" cy="217" r="3" fill="#0f172a"/>
+                                <text x="45" y="266" fill="#e0f2fe" font-size="9" font-weight="800">ELEVATION / TILT AXIS</text>
+                                <path d="M127 262L137 247" stroke="#7dd3fc" stroke-width="1.5"/>
+                            </g>
+                            <g id="output-azimuth-bearing">
+                                <ellipse cx="170" cy="296" rx="39" ry="10" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                                <ellipse cx="170" cy="293" rx="29" ry="7" fill="url(#metal-shade)" stroke="#f8fafc" stroke-width="1.5"/>
+                                <path d="M170 297V315" stroke="url(#metal-shade)" stroke-width="10" stroke-linecap="round"/>
+                                <path d="M135 315L205 315" stroke="#334155" stroke-width="13" stroke-linecap="round"/>
+                                <path d="M140 312L200 312" stroke="url(#metal-shade)" stroke-width="5" stroke-linecap="round"/>
+                                <path d="M207 297L247 297" stroke="#22d3ee" stroke-width="2" stroke-dasharray="4 3"/>
+                                <text x="251" y="301" fill="#a5f3fc" font-size="9" font-weight="800">AZIMUTH ROTATION AXIS</text>
+                            </g>
+                            <text x="155" y="333" fill="#fff" font-size="13" font-weight="800" text-anchor="middle">DUAL-AXIS PV TRACKER</text>
+                            <text id="output-panel-value" x="155" y="350" fill="#e0f2fe" font-size="11" font-weight="700" text-anchor="middle">— W | — V | — A</text>
+                            <text id="output-panel-area" x="155" y="367" fill="#bae6fd" font-size="11" font-weight="700" text-anchor="middle">Panel area: — cm²</text>
+                            <text id="output-axis-value" x="155" y="384" fill="#a5f3fc" font-size="10" font-weight="700" text-anchor="middle">Tilt axis: —° | Azimuth axis: —°</text>
+
+                            <!-- Cable gland and paired insulated power leads -->
+                            <circle cx="242" cy="218" r="5" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+                            <path d="M244 218C281 221 272 278 309 278" fill="none" stroke="#dc2626" stroke-width="4"/>
+                            <path d="M246 224C281 231 280 286 309 286" fill="none" stroke="#111827" stroke-width="4"/>
+                            <path d="M272 250C285 249 294 251 304 259" fill="none" stroke="#22d3ee" stroke-width="3" marker-end="url(#output-arrow)" stroke-dasharray="6 5"/>
+                            <text id="output-power-value" x="274" y="236" fill="#ecfeff" font-size="12" font-weight="800" text-anchor="middle">— W</text>
+
+                            <!-- Weatherproof charge controller with LCD and terminals -->
+                            <path d="M329 181L393 159L449 180L385 204Z" fill="#64748b" stroke="#cbd5e1" stroke-width="2"/>
+                            <path d="M329 181L385 204V298L329 276Z" fill="url(#controller-face)" stroke="#94a3b8" stroke-width="2"/>
+                            <path d="M385 204L449 180V274L385 298Z" fill="#0b1220" stroke="#64748b" stroke-width="2"/>
+                            <path d="M340 194L376 208V240L340 226Z" fill="#0b2530" stroke="#38bdf8" stroke-width="2"/>
+                            <path d="M345 203L371 213M345 212L371 222" stroke="#67e8f9" stroke-width="2" opacity=".8"/>
+                            <circle cx="346" cy="254" r="4" fill="#34d399" filter="url(#scene-light)"/>
+                            <circle cx="360" cy="260" r="4" fill="#fbbf24"/>
+                            <text x="361" y="278" fill="#e2e8f0" font-size="10" font-weight="800" text-anchor="middle">MPPT</text>
+                            <text x="400" y="242" fill="#f8fafc" font-size="11" font-weight="800" text-anchor="middle" transform="rotate(-20 400 242)">CHARGE</text>
+                            <text x="402" y="257" fill="#cbd5e1" font-size="9" font-weight="700" text-anchor="middle" transform="rotate(-20 402 257)">CONTROLLER</text>
+                            <path d="M450 225C473 218 486 222 506 235" fill="none" stroke="#dc2626" stroke-width="4"/>
+                            <path d="M450 234C473 233 488 237 506 244" fill="none" stroke="#111827" stroke-width="4"/>
+                            <path d="M466 221C482 217 494 222 504 229" fill="none" stroke="#22d3ee" stroke-width="3" marker-end="url(#output-arrow)" stroke-dasharray="6 5"/>
+
+                            <!-- Deep-cycle battery with molded case, terminals, and charge indicator -->
+                            <path d="M523 206L580 185L653 211L595 234Z" fill="#4b5563" stroke="#d1d5db" stroke-width="2"/>
+                            <path d="M523 206L595 234V316L523 288Z" fill="url(#battery-face)" stroke="#86efac" stroke-width="2"/>
+                            <path d="M595 234L653 211V293L595 316Z" fill="#052e16" stroke="#4ade80" stroke-width="2"/>
+                            <path d="M543 201V188H560V207M608 196V183H624V205" fill="#9ca3af" stroke="#e5e7eb" stroke-width="2"/>
+                            <rect x="545" y="235" width="36" height="40" rx="4" fill="#0f172a" stroke="#4ade80" stroke-width="1.5" transform="skewY(21)"/>
+                            <path d="M554 248v17m-8.5-8.5h17" stroke="#bbf7d0" stroke-width="4" stroke-linecap="round"/>
+                            <text x="561" y="291" fill="#dcfce7" font-size="9" font-weight="800" text-anchor="middle">12V DEEP CYCLE</text>
+                            <circle cx="626" cy="252" r="7" fill="#22c55e" stroke="#bbf7d0" stroke-width="2"/>
+                            <text x="589" y="339" fill="#fff" font-size="13" font-weight="800" text-anchor="middle">BATTERY STORAGE</text>
+                            <text id="output-energy-value" x="589" y="358" fill="#dcfce7" font-size="12" font-weight="700" text-anchor="middle">— Wh/day</text>
+
+                            <!-- Practical DC lamp load and illuminated bulb -->
+                            <path d="M658 241C690 241 699 263 727 263" fill="none" stroke="#dc2626" stroke-width="4"/>
+                            <path d="M658 249C690 249 699 271 727 271" fill="none" stroke="#111827" stroke-width="4"/>
+                            <path d="M723 181C704 181 693 196 697 214C699 224 707 230 709 239H737C739 229 747 223 749 213C753 195 741 181 723 181Z" fill="#fff1a8" stroke="#fbbf24" stroke-width="3" filter="url(#scene-light)"/>
+                            <path d="M710 242H736M712 249H734M716 256H730" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M723 166V157M689 178L682 171M756 178L763 171" stroke="#fff1a8" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M713 264L707 283H740L734 264Z" fill="#475569" stroke="#cbd5e1" stroke-width="2"/>
+                            <path d="M701 285H746" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+                            <text x="723" y="310" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">DC LOAD</text>
+                            <text x="450" y="402" fill="#e2e8f0" font-size="12" font-weight="600" text-anchor="middle">Outdoor system view · Live output values update with fixed parameters</text>
+                        </svg>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4 text-center">
+                        <div class="rounded-xl bg-slate-950 border border-slate-800 p-3">
+                            <div class="text-xs text-slate-400" data-en="Output Voltage" data-mr="आउटपुट व्होल्टेज">Output Voltage</div>
+                            <strong id="output-voltage-card" class="text-cyan-300 font-mono">—</strong>
+                        </div>
+                        <div class="rounded-xl bg-slate-950 border border-slate-800 p-3">
+                            <div class="text-xs text-slate-400" data-en="Output Current" data-mr="आउटपुट करंट">Output Current</div>
+                            <strong id="output-current-card" class="text-emerald-300 font-mono">—</strong>
+                        </div>
+                        <div class="rounded-xl bg-slate-950 border border-slate-800 p-3">
+                            <div class="text-xs text-slate-400" data-en="Calculated Power" data-mr="मोजलेली पॉवर">Calculated Power</div>
+                            <strong id="output-power-card" class="text-amber-300 font-mono">—</strong>
+                        </div>
+                        <div class="rounded-xl bg-slate-950 border border-slate-800 p-3">
+                            <div class="text-xs text-slate-400" data-en="Daily Energy" data-mr="दैनिक ऊर्जा">Daily Energy</div>
+                            <strong id="output-energy-card" class="text-sky-300 font-mono">—</strong>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -764,7 +980,7 @@
                     <div class="text-center pb-5 mb-6 border-b border-slate-800">
                         <h2 class="text-2xl sm:text-3xl font-extrabold text-white">- Graphical Analysis -</h2>
                         <p class="text-xs sm:text-sm text-slate-400 mt-1" data-en="Click the small arrow (▸) on the right side of any item to open its interactive performance graph." data-mr="आलेख (Graph) पाहण्यासाठी प्रत्येक पर्यायाच्या उजव्या बाजूच्या लहान बाणावर (▸) क्लिक करा.">
-                  Click the small arrow (<span class="text-purple-400 font-bold">▸</span>) on the right side of any item to open its interactive performance graph.
+                            Click the small arrow (<span class="text-purple-400 font-bold">▸</span>) on the right side of any item to open its interactive performance graph.
                         </p>
                     </div>
 
@@ -880,7 +1096,7 @@
                         <!-- Legend & Breakdown Cards -->
                         <div class="space-y-4">
                             <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4 flex items-center justify-between">
-                                <span class="text-xs sm:text-sm text-slate-400 font-semibold">Total Daily Harvested Energy</span>
+                                <spanclass="text-xs sm:text-sm text-slate-400 font-semibold">Total Daily Harvested Energy</span>
                                 <span id="dist-total-wh" class="text-xl sm:text-2xl font-extrabold text-white">0.00 Wh</span>
                             </div>
 
@@ -947,34 +1163,30 @@
                 </div>
 
                 <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 sm:p-8">
-                    <h3 class="text-xl font-bold text-white mb-6" data-en="Comparison: Fixed vs. Single-Axis vs. Dual-Axis" data-mr="तुलना: स्थिर पॅनेल, सिंगल-ॲक्सिस आणि ड्युअल-ॲक्सिस ट्रॅकर">Comparison: Fixed vs. Single-Axis vs. Dual-Axis</h3>
+                    <h3 class="text-xl font-bold text-white mb-6" data-en="Fixed Panel vs. Our Dual-Axis Tracker" data-mr="स्थिर पॅनेल आणि आपला ड्युअल-ॲक्सिस ट्रॅकर">Fixed Panel vs. Our Dual-Axis Tracker</h3>
                     <div class="overflow-x-auto">
                         <table class="w-full text-left border-collapse">
                             <thead>
                                 <tr class="border-b border-slate-700 text-amber-400 text-xs sm:text-sm uppercase">
                                     <th class="py-3 px-4" data-en="Feature" data-mr="वैशिष्ट्य">Feature</th>
                                     <th class="py-3 px-4" data-en="Fixed Mount" data-mr="स्थिर पॅनेल (Fixed)">Fixed Mount</th>
-                                    <th class="py-3 px-4" data-en="Single-Axis Tracker" data-mr="सिंगल-ॲक्सिस ट्रॅकर">Single-Axis Tracker</th>
-                                    <th class="py-3 px-4" data-en="Dual-Axis Tracker" data-mr="ड्युअल-ॲक्सिस ट्रॅकर">Dual-Axis Tracker</th>
+                                    <th class="py-3 px-4" data-en="Dual-Axis Project Tracker" data-mr="ड्युअल-ॲक्सिस प्रकल्प ट्रॅकर">Dual-Axis Project Tracker</th>
                                 </tr>
                             </thead>
                             <tbody class="divide-y divide-slate-800 text-sm text-slate-300">
                                 <tr>
                                     <td class="py-3.5 px-4 font-semibold text-white" data-en="Movement Direction" data-mr="फिरण्याची दिशा">Movement Direction</td>
-                                    <td class="py-3.5 px-4" data-en="None (Stationary)" data-mr="नाही (एकाच जागी स्थिर)">None (Stationary)</td>
-                                    <td class="py-3.5 px-4 text-emerald-400" data-en="East to West (1 Axis)" data-mr="पूर्व ते पश्चिम (१ अक्ष)">East to West (1 Axis)</td>
-                                    <td class="py-3.5 px-4 text-amber-400" data-en="East-West + North-South (2 Axes)" data-mr="पूर्व-पश्चिम + उत्तर-दक्षिण (२ अक्ष)">East-West + North-South (2 Axes)</td>
+                                    <td class="py-3.5 px-4" data-en="None (Stationary)" data-mr="नाही (स्थिर)">None (Stationary)</td>
+                                    <td class="py-3.5 px-4 text-amber-400" data-en="East-West rotation + vertical elevation tilt (2 axes)" data-mr="पूर्व-पश्चिम फिरवणे + उभी उंची/झुकाव (२ अक्ष)">East-West rotation + vertical elevation tilt (2 axes)</td>
                                 </tr>
                                 <tr>
-                                    <td class="py-3.5 px-4 font-semibold text-white" data-en="Efficiency Gain" data-mr="ऊर्जा वाढ">Efficiency Gain</td>
-                                    <td class="py-3.5 px-4">Baseline (0%)</td>
-                                    <td class="py-3.5 px-4 text-emerald-400">+25% to +30%</td>
-                                    <td class="py-3.5 px-4 text-amber-400">+35% to +45%</td>
+                                    <td class="py-3.5 px-4 font-semibold text-white" data-en="Energy Collection" data-mr="ऊर्जा संकलन">Energy Collection</td>
+                                    <td class="py-3.5 px-4">Reference (fixed position)</td>
+                                    <td class="py-3.5 px-4 text-amber-400">Tracks sunlight on both axes; actual gain depends on conditions.</td>
                                 </tr>
                                 <tr>
                                     <td class="py-3.5 px-4 font-semibold text-white" data-en="Motors & Sensors" data-mr="मोटार आणि सेन्सर्स">Motors & Sensors</td>
                                     <td class="py-3.5 px-4">0 Motors, 0 LDRs</td>
-                                    <td class="py-3.5 px-4">1 Servo Motor, 2 LDRs</td>
                                     <td class="py-3.5 px-4">2 Servo Motors, 4 LDRs</td>
                                 </tr>
                             </tbody>
@@ -995,10 +1207,10 @@
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
                         <div>
                             <span class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-400 text-xs font-bold uppercase" data-en="Interactive Demo" data-mr="लाईव्ह सिम्युलेशन">Interactive Demo</span>
-                            <h3 class="text-xl font-bold text-white mt-1" data-en="Sun Position & LDR Tracking Simulator" data-mr="सूर्याची स्थिती आणि LDR ट्रॅकिंग सिम्युलेटर">Sun Position & LDR Tracking Simulator</h3>
+                            <h3 class="text-xl font-bold text-white mt-1" data-en="Dual-Axis Sun & LDR Tracking Simulator" data-mr="ड्युअल-ॲक्सिस सूर्य आणि LDR ट्रॅकिंग सिम्युलेटर">Dual-Axis Sun & LDR Tracking Simulator</h3>
                         </div>
-                        <p class="text-xs text-slate-400 max-w-xs" data-en="Drag the slider below to move the Sun from East (0°) to West (180°) and observe how the LDRs and Servo Motor react." data-mr="सूर्य पूर्वेकडून (0°) पश्चिमेकडे (180°) नेण्यासाठी खालील स्लायडर सरकवा.">
-                            Drag the slider below to move the Sun from East (0°) to West (180°) and observe how the LDRs and Servo Motor react.
+                        <p class="text-xs text-slate-400 max-w-xs" data-en="Adjust the horizontal and vertical sliders to see how four LDR sensors and two servo motors respond." data-mr="चार LDR सेन्सर आणि दोन servo motors ची हालचाल पाहण्यासाठी आडवे व उभे sliders बदला.">
+                            Adjust the horizontal and vertical sliders to see how four LDR sensors and two servo motors respond.
                         </p>
                     </div>
 
@@ -1024,26 +1236,35 @@
                         </div>
                     </div>
 
-                    <div class="mb-6">
-                        <div class="flex justify-between text-xs font-semibold text-slate-300 mb-2">
-                            <span>Sun Angle: <strong id="sun-angle-text" class="text-amber-400 text-sm">90°</strong></span>
-                            <span>Servo Motor Angle: <strong id="servo-angle-text" class="text-emerald-400 text-sm">90°</strong></span>
-                        </div>
-                        <input type="range" id="sun-slider" min="15" max="165" value="90" class="w-full">
+                    <div class="mb-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <label class="text-xs font-semibold text-slate-300">Horizontal Sun / Servo Angle: <strong id="sun-angle-text" class="text-amber-400 text-sm">90°</strong>
+                            <input type="range" id="sun-slider" min="0" max="180" value="90" class="w-full mt-2" aria-label="Horizontal sun position">
+                        </label>
+                        <label class="text-xs font-semibold text-slate-300">Vertical Sun / Servo Angle: <strong id="elevation-angle-text" class="text-emerald-400 text-sm">45°</strong>
+                            <input type="range" id="elevation-slider" min="0" max="90" value="45" class="w-full mt-2" aria-label="Vertical sun elevation">
+                        </label>
                     </div>
 
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="grid grid-cols-2 lg:grid-cols-5 gap-4">
                         <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4">
-                            <div class="text-xs text-slate-400 mb-1">Left LDR (East) Analog Value</div>
-                            <div id="ldr-left-val" class="text-2xl font-bold text-amber-400">512 / 1023</div>
+                            <div class="text-xs text-slate-400 mb-1">East LDR (A0)</div>
+                            <div id="ldr-east-val" class="text-xl font-bold text-amber-400">512 / 1023</div>
                         </div>
                         <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4">
-                            <div class="text-xs text-slate-400 mb-1">Right LDR (West) Analog Value</div>
-                            <div id="ldr-right-val" class="text-2xl font-bold text-amber-400">512 / 1023</div>
+                            <div class="text-xs text-slate-400 mb-1">West LDR (A1)</div>
+                            <div id="ldr-west-val" class="text-xl font-bold text-amber-400">512 / 1023</div>
                         </div>
                         <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4">
+                            <div class="text-xs text-slate-400 mb-1">Top LDR (A2)</div>
+                            <div id="ldr-top-val" class="text-xl font-bold text-amber-400">512 / 1023</div>
+                        </div>
+                        <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4">
+                            <div class="text-xs text-slate-400 mb-1">Bottom LDR (A3)</div>
+                            <div id="ldr-bottom-val" class="text-xl font-bold text-amber-400">512 / 1023</div>
+                        </div>
+                        <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4 col-span-2 lg:col-span-1">
                             <div class="text-xs text-slate-400 mb-1">Controller Decision</div>
-                            <div id="sim-decision" class="text-sm font-bold text-emerald-400 mt-1">Balanced (Hold Position)</div>
+                            <div id="sim-decision" class="text-sm font-bold text-emerald-400 mt-1">Both axes balanced</div>
                         </div>
                     </div>
                 </div>
@@ -1061,25 +1282,35 @@
                     </div>
                     <pre id="arduinoCode" class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-xs sm:text-sm text-emerald-300 overflow-x-auto leading-relaxed"><code>#include &lt;Servo.h&gt;
 
-Servo solarServo;
-int ldrEastPin = A0;
-int ldrWestPin = A1;
-int servoPos = 90;
-int tolerance = 15;
+Servo horizontalServo;
+Servo verticalServo;
+const int ldrEast = A0, ldrWest = A1;
+const int ldrTop = A2, ldrBottom = A3;
+int horizontalPos = 90, verticalPos = 45;
+const int tolerance = 15;
 
 void setup() {
-  solarServo.attach(9);
-  solarServo.write(servoPos);
-  delay(500);
+  horizontalServo.attach(9);
+  verticalServo.attach(10);
+  horizontalServo.write(horizontalPos);
+  verticalServo.write(verticalPos);
 }
 
 void loop() {
-  int eastVal = analogRead(ldrEastPin);
-  int westVal = analogRead(ldrWestPin);
+  int eastVal = analogRead(ldrEast);
+  int westVal = analogRead(ldrWest);
+  int topVal = analogRead(ldrTop);
+  int bottomVal = analogRead(ldrBottom);
+
   if (abs(eastVal - westVal) &gt; tolerance) {
-    if (eastVal &gt; westVal &amp;&amp; servoPos &gt; 10) servoPos--;
-    else if (westVal &gt; eastVal &amp;&amp; servoPos &lt; 170) servoPos++;
-    solarServo.write(servoPos);
+    horizontalPos += eastVal &gt; westVal ? -1 : 1;
+    horizontalPos = constrain(horizontalPos, 0, 180);
+    horizontalServo.write(horizontalPos);
+  }
+  if (abs(topVal - bottomVal) &gt; tolerance) {
+    verticalPos += topVal &gt; bottomVal ? 1 : -1;
+    verticalPos = constrain(verticalPos, 0, 90);
+    verticalServo.write(verticalPos);
   }
   delay(50);
 }</code></pre>
@@ -1109,7 +1340,7 @@ void loop() {
                             <text x="65" y="365" fill="#94a3b8" font-size="12" font-weight="bold">COMMON GROUND (GND)</text>
 
                             <rect x="60" y="75" width="220" height="235" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
-                            <text x="170" y="100" fill="#fbbf24" font-size="13" font-weight="bold" text-anchor="middle">LDR SENSOR ARRAY</text>
+                            <text x="170" y="100" fill="#fbbf24" font-size="13" font-weight="bold" text-anchor="middle">FOUR-DIRECTION LDR ARRAY</text>
                             <line x1="120" y1="40" x2="120" y2="120" stroke="#ef4444" stroke-width="2"/>
                             <circle cx="120" cy="140" r="18" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
                             <text x="120" y="144" fill="#fbbf24" font-size="10" font-weight="bold" text-anchor="middle">LDR 1</text>
@@ -1132,18 +1363,29 @@ void loop() {
                             <text x="363" y="187" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">A0</text>
                             <rect x="342" y="202" width="42" height="22" rx="4" fill="#0f172a"/>
                             <text x="363" y="217" fill="#34d399" font-size="11" font-weight="bold" text-anchor="middle">A1</text>
-                            <rect x="466" y="185" width="42" height="24" rx="4" fill="#0f172a"/>
-                            <text x="487" y="201" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">D9</text>
+                            <rect x="342" y="232" width="42" height="22" rx="4" fill="#0f172a"/>
+                            <text x="363" y="247" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">A2</text>
+                            <rect x="342" y="262" width="42" height="22" rx="4" fill="#0f172a"/>
+                            <text x="363" y="277" fill="#34d399" font-size="11" font-weight="bold" text-anchor="middle">A3</text>
+                            <rect x="466" y="165" width="42" height="24" rx="4" fill="#0f172a"/>
+                            <text x="487" y="181" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">D9</text>
+                            <rect x="466" y="200" width="48" height="24" rx="4" fill="#0f172a"/>
+                            <text x="490" y="216" fill="#fbbf24" font-size="11" font-weight="bold" text-anchor="middle">D10</text>
                             <polyline points="120,185 342,185" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
                             <polyline points="220,198 305,198 305,213 342,213" fill="none" stroke="#34d399" stroke-width="2.5"/>
+                            <polyline points="120,230 300,230 300,243 342,243" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+                            <polyline points="220,242 310,242 310,273 342,273" fill="none" stroke="#34d399" stroke-width="2.5"/>
                             <line x1="425" y1="40" x2="425" y2="85" stroke="#ef4444" stroke-width="2.5"/>
                             <line x1="425" y1="300" x2="425" y2="345" stroke="#64748b" stroke-width="2.5"/>
 
                             <rect x="570" y="95" width="190" height="195" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
-                            <text x="665" y="120" fill="#34d399" font-size="13" font-weight="bold" text-anchor="middle">SERVO ACTUATOR</text>
-                            <line x1="508" y1="197" x2="590" y2="197" stroke="#fbbf24" stroke-width="2.5"/>
-                            <rect x="590" y="165" width="150" height="65" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
-                            <text x="665" y="201" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">Rotates Solar Panel</text>
+                            <text x="665" y="120" fill="#34d399" font-size="13" font-weight="bold" text-anchor="middle">DUAL SERVO ACTUATORS</text>
+                            <line x1="508" y1="177" x2="590" y2="177" stroke="#fbbf24" stroke-width="2.5"/>
+                            <line x1="514" y1="212" x2="590" y2="212" stroke="#fbbf24" stroke-width="2.5"/>
+                            <rect x="590" y="145" width="150" height="48" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+                            <text x="665" y="175" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">Horizontal · D9</text>
+                            <rect x="590" y="202" width="150" height="48" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+                            <text x="665" y="232" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">Vertical · D10</text>
                             <line x1="665" y1="40" x2="665" y2="95" stroke="#ef4444" stroke-width="2.5"/>
                             <line x1="665" y1="290" x2="665" y2="345" stroke="#64748b" stroke-width="2.5"/>
                         </svg>
@@ -1167,7 +1409,7 @@ void loop() {
                     <div class="bg-slate-900/90 border border-purple-500/30 rounded-2xl p-6 space-y-3">
                         <h3 class="text-xl font-bold text-purple-400"><i class="fa-solid fa-rocket mr-2"></i>Future Scope</h3>
                         <p class="text-sm text-slate-300">• <strong>IoT Live Telemetry:</strong> ESP32 cloud dashboard for mobile voltage/current tracking.</p>
-                        <p class="text-sm text-slate-300">• <strong>Dual-Axis Upgrade:</strong> Adding elevation tracking for seasonal North-South sun tilt.</p>
+                        <p class="text-sm text-slate-300">• <strong>Dual-Axis Refinement:</strong> Improve calibration, structural strength and seasonal elevation tracking.</p>
                         <p class="text-sm text-slate-300">• <strong>Automated Wiper Cleaning:</strong> Removes morning dust automatically to preserve efficiency.</p>
                     </div>
                 </div>
@@ -1187,6 +1429,48 @@ void loop() {
     <!-- ==================== JAVASCRIPT APPLICATION ENGINE ==================== -->
     <script>
         let currentLang = 'en';
+
+        const hindiTranslations = {
+            'Solar Tracking System': 'सोलर ट्रैकिंग सिस्टम',
+            'Interactive Project & Parameters Portal': 'इंटरैक्टिव प्रोजेक्ट और पैरामीटर पोर्टल',
+            'Home': 'होम',
+            'Project Home': 'प्रोजेक्ट होम',
+            'Our Parameters': 'हमारे पैरामीटर',
+            'Renewable Energy Automation & Analytics': 'नवीकरणीय ऊर्जा ऑटोमेशन और विश्लेषण',
+            'Automatic Solar Tracking System': 'स्वचालित सोलर ट्रैकिंग सिस्टम',
+            "Explore the 4 engineering fundamentals below or launch 'Our Parameters' to configure Fixed Parameters, inspect step-by-step calculations, and analyze live performance graphs.": 'नीचे दिए गए 4 इंजीनियरिंग सिद्धांत देखें या फिक्स्ड पैरामीटर सेट करने, चरण-दर-चरण गणनाएँ देखने और लाइव प्रदर्शन ग्राफ़ का विश्लेषण करने के लिए “हमारे पैरामीटर” खोलें।',
+            'Interactive Lab & Calculator': 'इंटरैक्टिव लैब और कैलकुलेटर',
+            'Configure Fixed Parameters (Weight, Area, Resistor, Rated Power, Voltage, Capacity) and dynamically compute Basic Parameters, Energy Parameters, Graphical Analysis & Daily Energy Distribution.': 'फिक्स्ड पैरामीटर (वज़न, क्षेत्रफल, रेसिस्टर, रेटेड पावर, वोल्टेज और क्षमता) सेट करें और बेसिक पैरामीटर, ऊर्जा पैरामीटर, ग्राफ़िकल विश्लेषण तथा दैनिक ऊर्जा वितरण की गणना करें।',
+            'Open Parameterss': 'पैरामीटर खोलें',
+            '1. Introduction to Solar Tracking': '1. सोलर ट्रैकिंग का परिचय',
+            'Click to explore in detail': 'विस्तार से जानने के लिए क्लिक करें',
+            '2. Working Principle (LDR Sensor Logic)': '2. कार्य सिद्धांत (LDR सेंसर लॉजिक)',
+            '3. Circuit Diagram & Sensors': '3. सर्किट डायग्राम और सेंसर',
+            '4. Advantages & Future Scope': '4. लाभ और भविष्य की संभावनाएँ',
+            'Our Parameters Menu': 'हमारे पैरामीटर मेनू',
+            'Select any parameter category below to configure inputs, view live formulas, and inspect charts.': 'इनपुट सेट करने, लाइव सूत्र देखने और चार्ट जाँचने के लिए नीचे कोई भी पैरामीटर श्रेणी चुनें।',
+            'Adjust Weight, Area, Resistor, Rated Power, Voltage & Capacity sliders': 'वज़न, क्षेत्रफल, रेसिस्टर, रेटेड पावर, वोल्टेज और क्षमता के स्लाइडर बदलें',
+            'Solar Output Diagram': 'सोलर आउटपुट डायग्राम',
+            'Visualize panel output flowing to the battery and load': 'पैनल से बैटरी और लोड तक जाने वाला आउटपुट देखें',
+            'Interactive Daily Energy Distribution Pie Diagram & Loss Breakdown': 'दैनिक ऊर्जा वितरण का इंटरैक्टिव पाई चार्ट और ऊर्जा हानि का विवरण',
+            'Solar Tracking System Diagram': 'सोलर ट्रैकिंग सिस्टम डायग्राम',
+            'System flow and live values from the calculated output': 'सिस्टम का प्रवाह और गणना किए गए आउटपुट के लाइव मान',
+            'Tracking Sweep': 'ट्रैकिंग कोण',
+            'Calculated Power': 'गणना की गई पावर',
+            'Daily Energy Output': 'दैनिक ऊर्जा आउटपुट',
+            '- Solar Output Diagram -': '- सोलर आउटपुट डायग्राम -',
+            'Output Voltage': 'आउटपुट वोल्टेज',
+            'Output Current': 'आउटपुट करंट',
+            'Select any parameter category below to configure inputs, view live formulas, and inspect charts.': 'इनपुट सेट करने, लाइव सूत्र देखने और चार्ट जाँचने के लिए नीचे कोई भी पैरामीटर श्रेणी चुनें।',
+            'Adjust the sliders below. Every change automatically updates Basic Parameters, Energy Parameters, Graphs & Pie Chart!': 'नीचे दिए गए स्लाइडर बदलें। हर बदलाव से बेसिक पैरामीटर, ऊर्जा पैरामीटर, ग्राफ़ और पाई चार्ट अपने-आप अपडेट होंगे।',
+            'Solar Output Diagram': 'सोलर आउटपुट डायग्राम',
+            'Dual-axis panel direction and electrical output update from the selected fixed parameters.': 'चुने गए फिक्स्ड पैरामीटर के अनुसार ड्यूल-एक्सिस पैनल की दिशा और विद्युत आउटपुट अपडेट होते हैं।',
+            'Tracking Sweep': 'ट्रैकिंग कोण',
+            'Calculated Power': 'गणना की गई पावर',
+            'Daily Energy Output': 'दैनिक ऊर्जा आउटपुट',
+            'Output Voltage': 'आउटपुट वोल्टेज',
+            'Output Current': 'आउटपुट करंट'
+        };
 
         // Global State for Fixed Parameters (Image 2)
         const fixedState = {
@@ -1241,7 +1525,7 @@ void loop() {
 
         // Sub-navigation inside 'Our Parameters' (Images 1 to 5 + Pie Diagram)
         function openParametersSub(sub) {
-            const subs = ['hub', 'instrument', 'fixed', 'basic', 'energy', 'graph', 'dist'];
+            const subs = ['hub', 'instrument', 'fixed', 'basic', 'energy', 'output', 'graph', 'dist'];
             const backBtn = document.getElementById('backToParametersBtn');
 
             subs.forEach(s => {
@@ -1269,19 +1553,19 @@ void loop() {
         // ==================== LANGUAGE SWITCHER ====================
         function setLanguage(lang) {
             currentLang = lang;
-            const btnEn = document.getElementById('btn-en');
-            const btnMr = document.getElementById('btn-mr');
-            if (lang === 'en') {
-                btnEn.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold transition bg-amber-500 text-slate-950';
-                btnMr.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold transition text-slate-400 hover:text-white';
-            } else {
-                btnMr.className ='px-2.5 py-1.5 rounded-lg text-xs font-semibold transition bg-amber-500 text-slate-950';
-                btnEn.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold transition text-slate-400 hover:text-white';
-            }
-            document.querySelectorAll('[data-en]').forEach(el => {
-                el.textContent = el.getAttribute('data-' + lang);
+            const buttonClasses = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold transition';
+            ['en', 'mr', 'hi'].forEach(code => {
+                const button = document.getElementById('btn-' + code);
+                button.className = `${buttonClasses} ${code === lang ? 'bg-amber-500 text-slate-950' : 'text-slate-400 hover:text-white'}`;
             });
-            updateSimulator(document.getElementById('sun-slider').value);
+            document.querySelectorAll('[data-en]').forEach(el => {
+                const englishText = el.getAttribute('data-en');
+                const text = lang === 'hi'
+                    ? (el.getAttribute('data-hi') || hindiTranslations[englishText] || englishText)
+                    : el.getAttribute('data-' + lang);
+                el.textContent = text || englishText;
+            });
+            updateSimulator(document.getElementById('sun-slider').value, document.getElementById('elevation-slider').value);
         }
 
         // ==================== FIXED PARAMETERS SLIDERS SYNC ====================
@@ -1497,6 +1781,37 @@ void loop() {
             ];
 
             renderParameterCards('energy-params-list', energyItems);
+            document.getElementById('diagram-angle-output').textContent = `${angleDeg.toFixed(1)}°`;
+            document.getElementById('diagram-power-output').textContent = `${avgPower.toFixed(2)} W`;
+            document.getElementById('diagram-energy-output').textContent = `${dailyEnergyWh.toFixed(2)} Wh/day`;
+
+            // Scale the PV module with panel area (area is proportional to width × height).
+            const panelScale = Math.max(0.55, Math.min(1.25, Math.sqrt(A_cm2 / 65)));
+            // Convert fixed-parameter calculations into visible dual-axis positions.
+            const tiltAxisDeg = 15 + ((trackingHours - 6.5) / 5) * 60;
+            const azimuthAxisDeg = ((angleDeg - 90) / 85) * 180;
+            const tiltRotation = tiltAxisDeg - 45;
+            const azimuthRotation = azimuthAxisDeg - 90;
+            document.getElementById('output-panel-module').setAttribute(
+                'transform', `translate(159 160) rotate(${tiltRotation.toFixed(1)}) skewX(${(azimuthRotation * 0.2).toFixed(1)}) scale(${panelScale.toFixed(3)}) translate(-159 -160)`
+            );
+            document.getElementById('output-elevation-yoke').setAttribute(
+                'transform', `rotate(${tiltRotation.toFixed(1)} 170 270)`
+            );
+            document.getElementById('output-azimuth-bearing').setAttribute(
+                'transform', `rotate(${azimuthRotation.toFixed(1)} 170 296)`
+            );
+            document.getElementById('output-axis-value').textContent = `Tilt: ${tiltAxisDeg.toFixed(1)}° | Azimuth: ${azimuthAxisDeg.toFixed(1)}°`;
+
+            // Update the dedicated solar output flow diagram and its live summary cards.
+            document.getElementById('output-panel-value').textContent = `Rated ${P_rated.toFixed(1)} W | ${solarVoltage.toFixed(2)} V | ${solarCurrent.toFixed(3)} A`;
+            document.getElementById('output-panel-area').textContent = `Panel area: ${A_cm2} cm²`;
+            document.getElementById('output-power-value').textContent = `${avgPower.toFixed(2)} W`;
+            document.getElementById('output-energy-value').textContent = `${dailyEnergyWh.toFixed(2)} Wh/day`;
+            document.getElementById('output-voltage-card').textContent = `${solarVoltage.toFixed(2)} V`;
+            document.getElementById('output-current-card').textContent = `${solarCurrent.toFixed(3)} A`;
+            document.getElementById('output-power-card').textContent = `${avgPower.toFixed(2)} W`;
+            document.getElementById('output-energy-card').textContent = `${dailyEnergyWh.toFixed(2)} Wh/day`;
 
             // 4. UPDATE ALL 4 GRAPHS (Image 5)
             renderAllCharts({ solarVoltage, solarCurrent, avgPower, trackingHours, tempDiffC, lightDiffLux, angleDeg });
@@ -1532,7 +1847,7 @@ void loop() {
                             class="calc-dot w-4 h-4 rounded-full ${isOpen ? 'bg-emerald-400 scale-125' : 'bg-amber-400'} hover:scale-125 transition-transform focus:outline-none shrink-0 ml-3 cursor-pointer"
                             aria-label="Show calculation for ${item.title}">
                         </button>
-                    </div>
+                        </div>
 
                     <!-- Expandable Formula & Calculation Drawer -->
                     <div id="calc-panel-${item.id}" class="${isOpen ? '' : 'hidden'} mt-3 bg-slate-900/90 border border-amber-500/30 rounded-xl p-3.5 text-xs space-y-1.5 fade-in">
@@ -1597,7 +1912,8 @@ void loop() {
                 xTitle: 'Time of Day',
                 yTitle: 'Temp (°C)'
             });
-      // 4. Light Intensity Vs Time
+
+            // 4. Light Intensity Vs Time
             const peakLux = Math.max(12000, lightDiffLux * 5.2);
             const luxCurve = [0.12, 0.52, 0.88, 1.0, 0.91, 0.56, 0.14].map(f => Math.round(f * peakLux));
             document.getElementById('g4-summary').textContent = `Peak Irradiance: ${peakLux.toLocaleString()} Lux`;
@@ -1680,7 +1996,8 @@ void loop() {
                 },
                 {
                     label: 'Direct DC Load Output',
-                    pct: +(directLoadShare * 100).toFixed(1),
+                    pct: +
+                        (directLoadShare * 100).toFixed(1),
                     wh: +(totalWh * directLoadShare).toFixed(2),
                     color: '#f59e0b' // Amber
                 },
@@ -1758,40 +2075,49 @@ void loop() {
             document.getElementById('pie-hover-info').textContent = `${label}: ${wh} Wh (${pct}%)`;
         }
 
-        // ==================== SECTION 2: SUN & LDR SIMULATOR ====================
+        // ==================== SECTION 2: DUAL-AXIS SUN & LDR SIMULATOR ====================
         const sunSlider = document.getElementById('sun-slider');
-        function updateSimulator(angleStr) {
-            const angle = parseInt(angleStr, 10);
-            document.getElementById('sun-angle-text').textContent = angle + '°';
-            document.getElementById('servo-angle-text').textContent = angle + '°';
+        const elevationSlider = document.getElementById('elevation-slider');
+        function updateSimulator(azimuthStr, elevationStr) {
+            const azimuth = Number(azimuthStr);
+            const elevation = Number(elevationStr);
+            document.getElementById('sun-angle-text').textContent = azimuth + '°';
+            document.getElementById('elevation-angle-text').textContent = elevation + '°';
 
-            const rad = (angle * Math.PI) / 180;
-            const leftPercent = 50 - Math.cos(rad) * 38;
-            const topPercent = 72 - Math.sin(rad) * 58;
-
+            const azimuthRad = (azimuth * Math.PI) / 180;
+            const leftPercent = 50 - Math.cos(azimuthRad) * 38;
+            const topPercent = 68 - elevation * 0.48;
             const simSun = document.getElementById('sim-sun');
             simSun.style.left = `calc(${leftPercent}% - 24px)`;
             simSun.style.top = `${topPercent}%`;
-            document.getElementById('sim-panel').style.transform = `rotate(${angle - 90}deg)`;
+            document.getElementById('sim-panel').style.transform = `rotate(${azimuth - 90}deg) rotateX(${(elevation - 45) * 0.35}deg)`;
 
-            const leftADC = Math.round(280 + ((180 - angle) / 180) * 680);
-            const rightADC = Math.round(280 + (angle / 180) * 680);
-            document.getElementById('ldr-left-val').textContent = `${leftADC} / 1023`;
-            document.getElementById('ldr-right-val').textContent = `${rightADC} / 1023`;
+            const eastADC = Math.round(280 + ((180 - azimuth) / 180) * 680);
+            const westADC = Math.round(280 + (azimuth / 180) * 680);
+            const topADC = Math.round(280 + (elevation / 90) * 680);
+            const bottomADC = Math.round(280 + ((90 - elevation) / 90) * 680);
+            document.getElementById('ldr-east-val').textContent = `${eastADC} / 1023`;
+            document.getElementById('ldr-west-val').textContent = `${westADC} / 1023`;
+            document.getElementById('ldr-top-val').textContent = `${topADC} / 1023`;
+            document.getElementById('ldr-bottom-val').textContent = `${bottomADC} / 1023`;
 
+            const horizontal = azimuth < 82 ? 'East' : azimuth > 98 ? 'West' : 'Horizontal balanced';
+            const vertical = elevation < 37 ? 'Lower' : elevation > 53 ? 'Higher' : 'Vertical balanced';
             const simDecision = document.getElementById('sim-decision');
-            if (angle < 82) {
-                simDecision.textContent = currentLang === 'en' ? 'East LDR Higher → Tilting East' : 'पूर्व LDR जास्त → पॅनेल पूर्वेकडे झुकले';
-                simDecision.className = 'text-sm font-bold text-amber-400 mt-1';
-            } else if (angle > 98) {
-                simDecision.textContent = currentLang === 'en' ? 'West LDR Higher → Tilting West' : 'पश्चिम LDR जास्त → पॅनेल पश्चिमेकडे झुकले';
-                simDecision.className = 'text-sm font-bold text-sky-400 mt-1';
-            } else {
-                simDecision.textContent = currentLang === 'en' ? 'LDRs Equal → Overhead Noon Lock' : 'दोन्ही LDR समान → दुपारची स्थिर स्थिती';
-                simDecision.className = 'text-sm font-bold text-emerald-400 mt-1';
-            }
+            simDecision.textContent = currentLang === 'en'
+                ? `${horizontal} / ${vertical} — adjust both axes as needed`
+                : currentLang === 'hi'
+                    ? `${horizontal} / ${vertical} — दोनों अक्षों को आवश्यकतानुसार समायोजित करें`
+                    : `${horizontal} / ${vertical} — दोन्ही अक्ष समायोजित करा`;
+            simDecision.className = azimuth >= 82 && azimuth <= 98 && elevation >= 37 && elevation <= 53
+                ? 'text-sm font-bold text-emerald-400 mt-1'
+                : 'text-sm font-bold text-amber-400 mt-1';
         }
-        sunSlider.addEventListener('input', e => updateSimulator(e.target.value));
+        function updateBothAxes() {
+            updateSimulator(sunSlider.value, elevationSlider.value);
+        }
+        sunSlider.addEventListener('input', updateBothAxes);
+        elevationSlider.addEventListener('input', updateBothAxes);
 
         function copyArduinoCode() {
             const codeText = document.getElementById('arduinoCode').innerText;
@@ -1807,7 +2133,7 @@ void loop() {
 
         // Initialize everything on window load
         window.onload = () => {
-            updateSimulator(90);
+            updateSimulator(90, 45);
             recalculateAllParameterss();
         };
     </script>
